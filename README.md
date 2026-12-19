@@ -1,4 +1,4 @@
-# SMART · v3
+# SMART · v4
 
 **Mesa central de coordinación para proyectos de construcción.**
 Proyecto presentado en HACK 2026 · Cámara Chilena de la Construcción.
@@ -21,8 +21,11 @@ El proyecto parte de una base generada con **Google AI Studio** antes del inicio
   - un radar en vivo que sigue el estado de las especialidades;
   - la gobernanza BIM y un hub empresarial;
   - un motor que lee y audita planos DXF.
+- **Servicios:** tipos de proveedores, cliente de la API, un motor simulado para funcionar sin backend real y el servicio principal de SmartCota.
+- **Login y navegación:** pantalla y modal de inicio de sesión, panel de conexión y cabecera de navegación.
+- **App integrada:** `App.tsx` conecta el login, la cabecera y las vistas en desarrollo.
 
-Con esta base, la página muestra el logo y la lista de los 3 escenarios de coordinación. Los motores trabajan por dentro y todavía no se ven en la página.
+Con esta base, la app tiene inicio de sesión y una cabecera para navegar entre las vistas. Los motores trabajan por dentro y la mayoría de las vistas todavía están en desarrollo.
 
 ---
 
