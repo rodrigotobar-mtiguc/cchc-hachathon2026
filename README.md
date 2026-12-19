@@ -1,9 +1,35 @@
-# SMART · v2
+# SMART · v3
 
 **Mesa central de coordinación para proyectos de construcción.**
 Proyecto presentado en HACK 2026 · Cámara Chilena de la Construcción.
 
 SMART revisa cada cambio entre especialidades, detecta choques e incumplimientos de la norma chilena antes de construir y ordena la aprobación de cada cambio. Funciona sin obligar al equipo a usar un mismo software BIM.
+
+---
+
+## Base del proyecto — documentada por Rodrigo Tobar
+
+El proyecto parte de una base generada con **Google AI Studio** antes del inicio del hackathon. Esa base incluye:
+
+- **Entorno y estructura:** React, Vite, TypeScript y Tailwind, con la estructura inicial de la página, sus estilos base y el logo.
+- **Servidor de comunicaciones:** servidor Express con su lógica y sus tests.
+- **Modelo de datos del dominio:** proyectos, especialidades, escenarios y auditorías.
+- **Paleta de colores** de la aplicación y **datos de ejemplo**, para que la plataforma funcione sin depender de fuentes externas.
+- **Autenticación de prueba** con sus tests.
+- **Motores de cálculo internos**, todos con sus tests:
+  - un motor determinista que evalúa los escenarios de coordinación;
+  - un radar en vivo que sigue el estado de las especialidades;
+  - la gobernanza BIM y un hub empresarial;
+  - un motor que lee y audita planos DXF.
+
+Con esta base, la página muestra el logo y la lista de los 3 escenarios de coordinación. Los motores trabajan por dentro y todavía no se ven en la página.
+
+---
+
+## Novedades de la v3
+
+### RAG normativo — Max Cantero
+- Terminó de subir los PDF de la normativa al **RAG**.
 
 ---
 
