@@ -7,9 +7,7 @@ SMART revisa cada cambio entre especialidades, detecta choques e incumplimientos
 
 ---
 
-## Base del proyecto — documentada por Rodrigo Tobar
-
-El proyecto parte de una base generada con **Google AI Studio** antes del inicio del hackathon. Esa base incluye:
+## Proyecto — documentada por Rodrigo Tobar
 
 - **Entorno y estructura:** React, Vite, TypeScript y Tailwind, con la estructura inicial de la página, sus estilos base y el logo.
 - **Servidor de comunicaciones:** servidor Express con su lógica y sus tests.
