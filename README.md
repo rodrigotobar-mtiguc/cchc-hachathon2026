@@ -1,84 +1,38 @@
-# Avance – Investigación, mentoría y base normativa para RAG
+# SMART · v2
 
-## Resumen
+**Mesa central de coordinación para proyectos de construcción.**
+Proyecto presentado en HACK 2026 · Cámara Chilena de la Construcción.
 
-En este avance trabajamos en la base de conocimiento del proyecto. Recibimos
-mentoría sobre los formatos BIM, revisamos proyectos similares y reunimos la
-normativa chilena de las especialidades que el sistema va a coordinar. Esa
-documentación se está preparando para cargarla en el módulo RAG (Retrieval
-Augmented Generation), que usarán los agentes para responder y fundamentar sus
-decisiones.
+SMART revisa cada cambio entre especialidades, detecta choques e incumplimientos de la norma chilena antes de construir y ordena la aprobación de cada cambio. Funciona sin obligar al equipo a usar un mismo software BIM.
 
-## 1. Mentoría
+---
 
-### Formatos IFC para BIM
-La mentoría nos explicó el formato IFC (Industry Foundation Classes), el
-estándar abierto para intercambiar modelos BIM entre software distintos
-(Revit, ArchiCAD, Tekla, etc.). Conclusiones para el proyecto:
+## Novedades de la v2
 
-- Usar IFC como formato de entrada principal de los modelos BIM, porque no
-  depende de un software propietario.
-- Leer de cada elemento su información (tipo, nivel, especialidad,
-  propiedades) además de la geometría, para detectar choques e
-  incumplimientos.
-- Mantener el soporte para DXF en los proyectos que todavía trabajan en 2D.
+### Agentes de costo, estructura y climatización — Max Cantero
+- Se subió la documentación que da contexto a los agentes de **costo**, **estructura** y **climatización**.
+- Con este material, cada agente revisa los cambios usando la información de su especialidad.
 
-### Proyectos similares y diferenciación
-La mentoría también nos mostró proyectos similares que ya existen en el
-mercado y nos recomendó diferenciarnos. Las líneas que definimos son:
+### Página de analítica — Cristóbal Walters
+- Avance en la **página de analítica** del proyecto.
 
-- Normativa chilena integrada: las decisiones se validan contra la
-  normativa local vigente, no solo contra reglas geométricas.
-- Coordinación agéntica por especialidad: cada especialidad tiene un
-  agente que entrega su veredicto con fundamento normativo.
-- Trazabilidad: cada decisión queda registrada con la norma o cláusula
-  que la respalda.
+### Página comercial — Claudio Tapia
+- Avance en la **página comercial** de SMART (`smart.html`):
+  - Portada orientada al negocio: *"Corrige el error en el plano, no en la obra."*
+  - Secciones de problema, solución y un ejemplo interactivo sobre el plano (planta y corte, antes y después).
+  - Cierre con el equipo, sus perfiles de LinkedIn y la participación en HACK 2026.
+  - Logo SMART vectorizado en SVG con sus colores originales.
+  - Empaquetada en **Docker** con nginx.
 
-## 2. Búsqueda de documentación normativa
+---
 
-Recopilamos la normativa aplicable a tres especialidades:
-
-### Estructura
-- LGUC y OGUC
-- DS 60 y DS 61 (MINVU)
-- NCh433 (diseño sísmico, nueva versión 2026)
-- NCh3171, NCh1537, NCh432 (viento), NCh2369, NCh1198
-
-### Climatización
-- OGUC 4.1.10 (reglamentación térmica)
-- OGUC 4.3.x (incendio en ductos)
-- NCh3308 y NCh3309
-- DS 594, DS 10, DS 66, DS 38
-- Planes de descontaminación (PDA)
-
-### Eléctrico
-- Normativa SEC para instalaciones eléctricas (en recopilación)
-
-## 3. Implementación de la documentación para RAG
-
-Empezamos a preparar los documentos normativos para cargarlos en el RAG:
-
-1. Recopilación: descarga de las normas y decretos en PDF desde sus
-   fuentes oficiales.
-2. Clasificación: cada documento se etiqueta por especialidad
-   (Estructura, Climatización, Eléctrico) y por tipo (ley, ordenanza,
-   decreto, norma NCh).
-3. Segmentación (chunking): los documentos se dividen en fragmentos por
-   artículo o cláusula, para que el agente pueda citar la parte exacta.
-4. Indexación: los fragmentos se cargan en la base de conocimiento de
-   cada especialidad, para que su agente los consulte al evaluar un cambio.
 
 ## Equipo
 
-- Claudio Tapia
-- Max Cantero
-- Cristobal Walters
-- Claudia Pinto
-- Luis Rodrigo Tobar
-
-## Próximos pasos
-
-- Terminar la recopilación de la normativa eléctrica.
-- Completar la carga de los documentos en el RAG y probar consultas por
-  especialidad.
-- Integrar la lectura de modelos IFC con la validación normativa.
+| Integrante | Rol | LinkedIn |
+|---|---|---|
+| Rodrigo Tobar | Arquitecto IA | [luisrodrigotobar](https://www.linkedin.com/in/luisrodrigotobar/) |
+| Max Cantero | Desarrollador IA | [max-cantero](https://www.linkedin.com/in/max-cantero/) |
+| Claudia Pinto | Arquitecta | [cz-claudiazuniga](https://www.linkedin.com/in/cz-claudiazuniga/) |
+| Cristóbal Walters | Data scientist | [cristobal-walters](https://www.linkedin.com/in/cristobal-walters/) |
+| Claudio Tapia | Desarrollador IA | [claudio-tapia-c](https://www.linkedin.com/in/claudio-tapia-c/) |
